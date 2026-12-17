@@ -30,57 +30,6 @@ I value curiosity, practical experience, and continuous improvement. I'm always 
 
 ---
 
-## 🚀 Featured Projects
-
-### [Neonboard](https://github.com/mahdipaydar007/neonboard)
-
-A cyberpunk-inspired task management application designed around productivity, privacy, and simplicity.
-
-- Task and project management
-- Kanban board and calendar
-- Timers and recurring routines
-- Local storage, offline functionality, and data backup
-
-**Built with:** HTML, CSS, JavaScript
-
-[Live Demo](https://neonboard-tan.vercel.app/) · [Source Code](https://github.com/mahdipaydar007/neonboard)
-
-### [Interactive Avatars](https://github.com/mahdipaydar007/interactive-avatars)
-
-An interactive team presentation featuring nine animated vector avatars, each with its own unique animation.
-
-- Interactive hover and touch animations
-- Responsive layout
-- Lightweight implementation
-- Accessible interactions
-
-**Built with:** HTML, CSS, JavaScript
-
-[Live Demo](https://interactive-avatars-umber.vercel.app/) · [Source Code](https://github.com/mahdipaydar007/interactive-avatars)
-
-### [Dot Globe](https://github.com/mahdipaydar007/dot-globe)
-
-An interactive visualization of Earth built from thousands of animated dots, featuring glowing capitals and shooting stars.
-
-- Interactive globe rotation
-- Animated shooting stars
-- Highlighted world capitals
-- Custom 3D-style visualization
-
-**Built with:** HTML, CSS, JavaScript
-
-[Live Demo](https://dot-globe-ten.vercel.app/) · [Source Code](https://github.com/mahdipaydar007/dot-globe)
-
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=mahdipaydar007&theme=transparent&hide_border=true" alt="GitHub contribution streak" />
-</p>
-
----
-
 ## 🎨 Beyond Technology
 
 Outside of programming, I spend my time exploring other interests:
